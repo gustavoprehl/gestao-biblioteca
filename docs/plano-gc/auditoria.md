@@ -59,7 +59,7 @@ curl -s https://<app>.onrender.com/health           # versão e commit em produ�
 | F3 | ✔ Conforme | `## [0.1.0] - 2026-11-30` presente |
 | F4 | ✔ Conforme | busca por segredos sem ocorrências; `.env` e `*.db` estão no `.gitignore` |
 | F5 | ✔ Conforme | imagem construída uma única vez na etapa de aceitação e publicada como `sha-b8ef7f4`/`v0.1.0` |
-| F6 | ✔ Conforme | pipeline da tag `v0.1.0` disparado; a `main` em `b8ef7f4` passou nas 3 etapas |
+| F6 | ✔ Conforme | pipeline da tag `v0.1.0` concluído com sucesso nas 3 etapas; [Release v0.1.0](https://github.com/gustavoprehl/gestao-biblioteca/releases/tag/v0.1.0) criada |
 | F7 | — N/A | workflow de entregáveis criado depois da tag (issue #9) |
 | F8 | ⚠ Observação | os 2 commits da B0 foram feitos direto na `main`, antes da definição do fluxo de PR (setup inicial). A partir da B0, toda mudança passa por PR |
 
