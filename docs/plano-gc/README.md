@@ -230,7 +230,7 @@ com a `main`; merge somente por *squash*; branch apagada após o merge.
 **Decisão sobre proteção da branch `main`:** por decisão da equipe, as regras acima
 **não** são impostas tecnicamente por *branch protection* do GitHub; elas são garantidas
 por processo (template de PR, CODEOWNERS, revisão obrigatória combinada em equipe e
-pipeline). A decisão foi registrada como Solicitação de Mudança (ver issue #7). O risco
+pipeline). A decisão foi registrada como Solicitação de Mudança (issue #32, aprovada pelo CCB). O risco
 aceito é um push direto na `main`; ele é mitigado pelos hooks de pre-commit e pelo
 pipeline, que impede a implantação de código que não passe nos testes.
 
